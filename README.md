@@ -5,6 +5,8 @@ Python and R scripts for analysis of single-locus barcode data. From the source 
 
 Reference sequences can be added using the ```genbank_download.py``` script, which downloads sequences listed in a CSV file from the GenBank database.
 
+For multiple sequence alignment, mafft software is used, the alignment is trimmed by TrimAl and used as an input dataset for IQTree2. The tree is visualised using ggtree package in R.
+
 ## Installation
 
 ### Requirements
