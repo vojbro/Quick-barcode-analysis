@@ -1,0 +1,12 @@
+02_all_sequences.fas
+03_alignment.fas
+04_alignment_tr.fas
+05_phylo/
+06_tree.pdf
+__pycache__/
+venv/
+*.~lock
+*.pyc
+*.pdf
+.Rhistory
+.git/
