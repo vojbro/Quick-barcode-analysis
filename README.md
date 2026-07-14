@@ -1,7 +1,7 @@
-# Quick barcode data analysis
+# Quick barcode analysis
 
 ## Introduction
-Python and R scripts for analysis of single-locus barcode data. From the source sequences in FASTA format, a maximum likelihood tree is automatically calculated and visualised. The code is intended to facilitate routine identification of barcoded samples using a custom reference dataset.
+Python and R scripts for analysis of single-locus barcode data. From the source sequences in FASTA format, a maximum likelihood tree is automatically inferred and visualised. The code is intended to facilitate routine identification of barcoded samples using a custom selection of reference sequences.
 
 Reference sequences can be added using the ```genbank_download.py``` script, which downloads sequences listed in a CSV file from the GenBank database.
 
