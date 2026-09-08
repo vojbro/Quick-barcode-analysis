@@ -86,7 +86,7 @@ if __name__ == "__main__":
     parser = ArgumentParser()
     parser.add_argument("-f","--force-overwrite",dest="overwrite",default=False, action='store_true', help="If label of a downloaded sequence matches already existing fasta file in OUTPUT_DIR, the file will be overwritten.")
     parser.add_argument(dest="infile", help="Semicolon separated file with accession numbers and desired labels of the sequences.",metavar="INPUT_FILE")
-    parser.add_argument(dest="output_path", help="Filename, where the gpx file should be written.", metavar="OUTPUT_DIR")
+    parser.add_argument(dest="output_path", help="Output directory, where the sequences should be saved.", metavar="OUTPUT_DIR")
     args = parser.parse_args()
     overwrite = args.overwrite
     infile = args.infile
